@@ -24,41 +24,7 @@
 
 ## 🧭 &nbsp;Who I am
 
-```python
-class AzizLoukil:
-    role       = "Data Project Coordinator @ JPB Système"
-    profile    = "Data Analyst | Data Science Engineer"
-    education  = ["Engineering degree, Data Science — ESPRIT",
-                  "M2 Intelligent Systems & Applications — Université Gustave Eiffel"]
-    daily      = ["SQL Server", "Power BI", "Python", "Excel / Power Query"]
-    focus      = ["Business Intelligence", "Machine Learning", "Deep Learning",
-                  "Explainable AI", "Time Series", "Generative AI"]
-    languages  = {"Arabic": "native", "French": "fluent", "English": "fluent", "Spanish": "basic"}
-    philosophy = "A model is only as good as the decision it helps someone make."
-```
-
-I'm a **double-degree Data Science engineer** working in an **industrial environment**. I prepare and analyse production data with SQL Server, build Power BI decision dashboards, and work with business teams all the way from gathering needs to rolling out tools on the shop floor. On the side, I build **AI-powered apps**: generative-AI tools, predictive models and interactive 3D experiences.
-
----
-
-## 💼 &nbsp;Experience
-
-| | Role | Company | Period |
-|:--:|:--|:--|:--|
-| 🏭 | **Data Project Coordinator** — Power BI dashboards on routing times vs. actual times, production-data reliability workflows, a France ↔ Poland routing-time optimization project, and rollout of a time-tracking app on the shop floor | **JPB Système** · Île-de-France | 02/2026 – now |
-| 📊 | **Data Analyst Intern** — SQL preparation of production data, Power BI production tracking, Excel KPI automation | **JPB Système** · Île-de-France | 05/2025 – 09/2025 |
-| 📈 | **Data Scientist Intern** — LSTM stock forecasting (**+15%** trend reliability), a mean-variance + Monte-Carlo portfolio that **beat the S&P 500**, K-means and KNN/SVM/RF stock selection | **Linedata** · Tunisia | 07/2024 – 09/2024 |
-| 📱 | **Mobile Developer Intern** — Flutter app with real-time geolocation and alerts for sailors in distress (**−30%** rescue time) | **Telcotec** · Tunisia | 06/2023 – 07/2023 |
-
----
-
-## 🎓 &nbsp;Education
-
-| | Degree | School | Period |
-|:--:|:--|:--|:--|
-| 🇫🇷 | **Master 2 — Intelligent Systems & Applications** | Université Gustave Eiffel · Champs-sur-Marne | 2024 – 2025 |
-| 🇹🇳 | **Engineering Degree in Computer Science — Data Science** | ESPRIT · Tunis | 2020 – 2025 |
-| 📜 | **Baccalauréat** | Collège Sadiki · Tunis | 2020 |
+**Data Analyst & Data Science Engineer** (ESPRIT × Université Gustave Eiffel), currently turning industrial production data into decisions with **SQL Server, Power BI and Python**. On the side, I build AI-powered apps, from predictive models to generative-AI tools.
 
 ---
 
@@ -113,9 +79,7 @@ I'm a **double-degree Data Science engineer** working in an **industrial environ
 ### 🎨 Manga Studio
 **Generative AI · FastAPI · LLM + image models**
 
-Turns any text into finished manga pages. **Claude** writes the storyboard (panels, camera shots, dialogue, SFX), then **OpenAI / Gemini** image models draw each panel in the style you pick. You can attach your own photos so characters look like real people, edit any panel with a photo, and export lettered pages with editable speech balloons.
-
-`LLM orchestration` `prompt design` `character consistency`
+Turns any text into manga pages: Claude writes the storyboard, image models draw the panels.
 
 </td>
 <td width="50%" valign="top">
@@ -123,9 +87,7 @@ Turns any text into finished manga pages. **Claude** writes the storyboard (pane
 ### 🏎️ Sketch GP
 **Three.js · WebSockets · Real-time multiplayer**
 
-An F1-style racing game. One player **draws the circuit** and up to 8 friends race on it in **3D**. It supports four car classes and gamepads, and each car class has its own **engine sound synthesized per cylinder** that follows the RPM and throttle. You run it with one command and no install.
-
-`3D graphics` `netcode` `procedural audio`
+Multiplayer F1-style racing game: draw a circuit, then race your friends on it in 3D.
 
 </td>
 </tr>
@@ -135,7 +97,7 @@ An F1-style racing game. One player **draws the circuit** and up to 8 friends ra
 ### ⚽ [Football Outcome Prediction + XAI](https://github.com/AmineTlili/Football-Match-Outcome-Prediction-XAI)
 **XGBoost · SHAP · LIME · QRT Data Challenge**
 
-Predicts home win, draw or away win from noisy, imbalanced, high-dimensional team and player stats (**23.8% missing values** handled), reaching **79% accuracy**, then **explains each prediction** with SHAP and LIME. Built for the QRT challenge on ChallengeData (ENS).
+Predicts match results (79% accuracy) and explains each prediction with SHAP and LIME.
 
 </td>
 <td width="50%" valign="top">
@@ -143,7 +105,7 @@ Predicts home win, draw or away win from noisy, imbalanced, high-dimensional tea
 ### 📈 [AI Portfolio Management](https://github.com/loukil33/Portfolio-Management-using-AI)
 **ML · LSTM · Mean-Variance Optimization · Linedata internship**
 
-A complete CRISP-DM pipeline: stock clustering and classification (growth vs defensive), **LSTM** price forecasting, then **efficient-frontier and Monte-Carlo** allocation to maximize the Sharpe ratio, compared against the S&P 500.
+Picks stocks with ML, forecasts prices with LSTM and optimizes a portfolio that beats the S&P 500.
 
 </td>
 </tr>
@@ -153,7 +115,7 @@ A complete CRISP-DM pipeline: stock clustering and classification (growth vs def
 ### 🛴 [Micromobility Multi-Agent Simulation](https://github.com/loukil33/MAS_Project)
 **Mesa · Agent-based modelling**
 
-Simulates a shared e-scooter fleet across a city: vehicles, users and charging stations act as independent agents. Models battery life cycles and demand hotspots, with live dashboards showing availability and wait times.
+Agent-based simulation of a shared e-scooter fleet: demand, batteries and recharging.
 
 </td>
 <td width="50%" valign="top">
@@ -161,7 +123,7 @@ Simulates a shared e-scooter fleet across a city: vehicles, users and charging s
 ### 🎵 [Spotify Ranking with MCDM](https://github.com/loukil33/Decision-Making-Project)
 **AHP · Entropy · TOPSIS · PROMETHEE II**
 
-Ranks tracks across seven popularity criteria and compares **objective weights (Entropy) with subjective weights (AHP)** across five decision algorithms, to find which combination works best for recommendation.
+Ranks songs with 5 decision-making methods, comparing Entropy and AHP weights.
 
 </td>
 </tr>
@@ -171,7 +133,7 @@ Ranks tracks across seven popularity criteria and compares **objective weights (
 ### 🔢 [Digit Recognizer (CNN + XAI)](https://github.com/loukil33/Digit-Recognizer)
 **Deep learning · Kaggle**
 
-A convolutional network for handwritten digits, with an explainability notebook that shows *what the network looks at*.
+A CNN for handwritten digits, with a notebook that shows what the network looks at.
 
 </td>
 <td width="50%" valign="top">
@@ -179,7 +141,7 @@ A convolutional network for handwritten digits, with an explainability notebook 
 ### ⛽ [FuelVision — Smart Oil-Sector Platform](https://github.com/MF-BA/PGS_4DS1_Project)
 **Flask · MongoDB · SARIMA · K-means · TSP**
 
-Built in partnership with **PGS**: K-means anomaly detection on injectors and meters (volume gaps), **SARIMA** stock-level forecasting, and **delivery route optimization (TSP)**, all delivered in a web app for managing stock, orders, deliveries and equipment.
+Anomaly detection, stock forecasting and delivery-route optimization for an oil distributor.
 
 </td>
 </tr>
