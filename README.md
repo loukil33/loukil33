@@ -231,7 +231,7 @@ Built in partnership with **PGS**: K-means anomaly detection on injectors and me
 
 ## 🌱 &nbsp;Right now
 
-- 🏭 Turning **industrial production data** into reliable KPIs and Power BI dashboards at JPB Système
+- 🏭 Turning **industrial production data** into reliable KPIs and Power BI dashboards
 - 🔭 Building **generative-AI tools** that put LLMs and image models in the same pipeline
 - 🎮 Experimenting with **real-time 3D** and synthesized audio in the browser
 - 📫 Reach me at **[mohamedazizloukil@gmail.com](mailto:mohamedazizloukil@gmail.com)** or on **[LinkedIn](https://linkedin.com/in/mohamed-aziz-loukil)**
